@@ -11,7 +11,7 @@ https://docs.google.com/spreadsheets/d/1ap2Kj4wlIVgv8TJh3AfPWRahb-jkmg4w7ppBpV3p
 Python solutions are in python_solutions.py
 
 ## Screen Recording
-[PASTE DRIVE LINK HERE](https://drive.google.com/file/d/1H9UeUaKLhDOxRyIVYJbigqy48Fo6CYmo/view?usp=sharing)
+https://drive.google.com/file/d/1H9UeUaKLhDOxRyIVYJbigqy48Fo6CYmo/view?usp=sharing
 
 ## Explanation (Audio Issue)
 
